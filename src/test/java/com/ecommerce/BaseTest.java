@@ -4,7 +4,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
 import com.ecommerce.driver.DriverFactory;
-import com.ecommerce.utilities.ConfigReader;
+
 
 import org.apache.logging.log4j.Logger;
 import com.ecommerce.utilities.LoggerUtils;

@@ -56,6 +56,8 @@ public class Bstack_LoginTest extends BaseTest
 	*/ 
 	@Test(dataProvider = "loginData", dataProviderClass = LoginDataProvider.class)
     public void verifyLogin(String username, String password) {
+		
+		  logger.info("Test started");
 
 	          DriverFactory.getDriver().get(ConfigReader.getProperty("url"));
 
