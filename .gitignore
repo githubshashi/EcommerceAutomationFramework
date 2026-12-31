@@ -1,0 +1,25 @@
+# Maven build output
+target/
+
+# Eclipse IDE
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Generated reports
+reports/
+screenshots/
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Sensitive local configuration
+.env
+config-local.properties
