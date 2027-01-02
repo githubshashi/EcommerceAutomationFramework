@@ -70,7 +70,7 @@ public class Bstack_LoginTest extends BaseTest
 	       //   System.out.println("Login successful for user: " + username);
 	          
 	          logger.info("Login successful for user:"+ username);
-//              logger.debug("This is a DEBUG message");
+//            logger.debug("This is a DEBUG message");
 //	          logger.info("This is an INFO message");
 //	          logger.warn("This is a WARN message");
 //	          logger.error("This is an ERROR message");

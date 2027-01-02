@@ -28,9 +28,13 @@
                     </suiteXmlFile>
                 </suiteXmlFiles>
 
+              
+                
                 <systemPropertyVariables>
-                    <browser>${browser}</browser>
-                </systemPropertyVariables>
+   					<browser>${browser}</browser>
+    				<headless>${headless}</headless>
+    				<headless>false</headless>
+				</systemPropertyVariables>
             </configuration>
         </plugin>
     </plugins>

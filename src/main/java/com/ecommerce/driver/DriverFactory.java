@@ -5,6 +5,7 @@ import java.time.Duration;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
 import org.apache.logging.log4j.Logger;
@@ -30,8 +31,17 @@ public class DriverFactory
         {
 
             case "chrome":
-                webDriver = new ChromeDriver();
-                break;
+            	 ChromeOptions options = new ChromeOptions();
+
+            	    boolean headless = Boolean.parseBoolean(
+            	            System.getProperty("headless", "false"));
+
+            	    if (headless) {
+            	        options.addArguments("--headless=new");
+            	        options.addArguments("--window-size=1920,1080");
+            	    }
+
+            	    driver.set(new ChromeDriver(options));
 
             case "firefox":
                 webDriver = new FirefoxDriver();
